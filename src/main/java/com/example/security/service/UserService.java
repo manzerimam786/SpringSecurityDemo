@@ -1,6 +1,7 @@
 package com.example.security.service;
 
 
+import com.example.security.jwt.JWTService;
 import com.example.security.model.Users;
 import com.example.security.repository.UserRepo;
 import org.springframework.beans.factory.annotation.Autowired;

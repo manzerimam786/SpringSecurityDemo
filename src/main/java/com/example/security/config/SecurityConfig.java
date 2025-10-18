@@ -1,5 +1,6 @@
 package com.example.security.config;
 
+import com.example.security.jwt.JwtFilter;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

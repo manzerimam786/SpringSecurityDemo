@@ -1,4 +1,4 @@
-package com.example.security.service;
+package com.example.security.jwt;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
